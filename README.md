@@ -1,52 +1,51 @@
 <p align="center">
-  <img src="assets/img/logo-640.png" width="150" alt="SamuLauncher">
+  <img src="assets/img/logo-640.png" width="150" alt="Zick Launcher">
 </p>
 
-<h1 align="center">SamuLauncher</h1>
+<h1 align="center">Zick Launcher</h1>
 
 <p align="center">
-  <strong>Launcher de Minecraft para Windows com Fabric, Forge, NeoForge e Quilt.</strong><br>
-  Instale versões, organize seus mods e entre no jogo sem dor de cabeça.
+  <strong>Launcher de Minecraft para Windows com instâncias, mods, skins em 3D e Fabric, Forge, NeoForge e Quilt.</strong><br>
+  Roxo, leve e feito para jogar.
 </p>
 
 <p align="center">
-  <a href="https://zicklabs.github.io/samulauncher-site/"><img src="https://img.shields.io/badge/site-oficial-7ce22e?style=flat-square" alt="Site oficial"></a>
-  <a href="https://github.com/ZickLabs/samulauncher"><img src="https://img.shields.io/badge/GitHub-ZickLabs%2Fsamulauncher-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://zicklabs.github.io/zick-launcher-site/"><img src="https://img.shields.io/badge/site-oficial-a855f7?style=flat-square" alt="Site oficial"></a>
+  <a href="https://github.com/ZickLabs/zick-launcher"><img src="https://img.shields.io/badge/GitHub-ZickLabs%2Fzick--launcher-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows 10 e 11">
   <img src="https://img.shields.io/badge/licen%C3%A7a-MIT-8b5cf6?style=flat-square" alt="Licença MIT">
 </p>
 
 ---
 
-## 🚧 Nova versão em desenvolvimento
+## 🚧 Beta em desenvolvimento
 
-Estamos trabalhando na próxima versão do SamuLauncher. Os instaladores e as releases antigas foram removidos temporariamente do GitHub, e o download também saiu do site oficial.
+O **Zick Launcher** é a nova geração do SamuLauncher. A primeira pré-release (**2.0.0-beta.1**) está publicada no repositório do launcher no GitHub.
 
-- A nova versão trará melhorias nas **skins do multiplayer**, mais estabilidade e ajustes de desempenho.
-- Ainda não há data de lançamento. Acompanhe o [repositório](https://github.com/ZickLabs/samulauncher) e as [issues](https://github.com/ZickLabs/samulauncher/issues) para saber quando o download voltar.
-- Quem já tem o launcher instalado pode continuar jogando normalmente. As atualizações automáticas ficam pausadas até o novo lançamento.
+- O **site oficial continua sem download** nesta fase beta. O instalador é publicado apenas nas Releases do GitHub.
+- O download no site volta quando a versão estável for lançada.
+- Quem já usava o SamuLauncher tem as instâncias, contas, skins e versões migradas automaticamente.
 
-## 🎮 O que é o SamuLauncher
+## ✨ O que é o Zick Launcher
 
-Um launcher de Minecraft feito para deixar tudo em um só lugar: as versões do jogo, os mod loaders, os mods e as skins. Você escolhe o que quer, o launcher cuida do resto — inclusive de baixar o Java e o Minecraft base na primeira vez.
+Um launcher de Minecraft feito para deixar tudo em um só lugar: versões do jogo, mod loaders, mods, skins e contas. Você escolhe o que quer jogar e o launcher cuida do resto — inclusive de baixar o Java e o Minecraft base na primeira vez.
 
-## ✨ O que você encontra
+## 🎮 O que você encontra
 
-- 🧩 **Quatro loaders** — Fabric, Forge, NeoForge e Quilt na mesma instalação
-- 📦 **Mods, modpacks, resource packs e shaders** direto do **Modrinth** e do **CurseForge**
-- 🔗 **Dependências automáticas** — ao instalar um mod, o launcher baixa junto o que ele precisa
-- 🗂️ **Instâncias separadas** — cada versão tem seus próprios saves, mods e configurações
-- 🎨 **Skins com preview 3D** e skins locais por perfil
-- 👥 **Skins no multiplayer** — melhorias em desenvolvimento para a próxima versão
-- 🎧 **Discord Rich Presence** — mostre "Jogando SamuLauncher" no seu perfil, com a aba atual e a instância em jogo
-- ☕ **Java automático** — o launcher detecta e instala o Java certo quando necessário
-- ⚙️ **RAM, resolução e argumentos do Java** com valores recomendados para o seu PC
-- 🖥️ **Interface renovada** — tela inicial repensada, acesso rápido, fundo atmosférico e seis temas
-- 🔄 **Atualização automática** — volta a funcionar quando a nova versão for publicada
-- 📜 **Console integrado** para acompanhar downloads e entender qualquer erro
-- 🚪 **Entrar direto em um servidor** pelo campo opcional na tela inicial
+- **Quatro mod loaders** — Fabric, Forge, NeoForge e Quilt na mesma instalação
+- **Mods, modpacks, resource packs e shaders** direto do **Modrinth** e do **CurseForge**
+- **Dependências automáticas** — ao instalar um mod, o launcher baixa junto o que ele precisa
+- **Instâncias separadas** — cada versão tem seus próprios saves, mods e configurações
+- **Skins com preview 3D** — envie o PNG, gire o modelo e aplique na conta ativa
+- **Skins no multiplayer** — publicação de textura e comando `/skin` para servidores com SkinsRestorer
+- **Contas offline** — perfis locais com nick e UUID próprios
+- **Java automático** — o launcher baixa o Java certo para cada versão
+- **Discord Rich Presence** — atividade, instância e tempo de jogo no perfil
+- **Console integrado** — logs ao vivo para acompanhar downloads e diagnosticar erros
+- **Temas e desempenho** — sete temas de cor e modo de desempenho para PCs modestos
+- **Atualização automática** — canais estável e beta
 
-## 💻 Requisitos
+## 📋 Requisitos
 
 - Windows 10 ou 11, 64 bits
 - Conexão com a internet (para baixar o jogo e os componentes na primeira vez)
@@ -55,68 +54,43 @@ Um launcher de Minecraft feito para deixar tudo em um só lugar: as versões do 
 ## ❓ Perguntas frequentes
 
 <details>
-<summary><strong>Ainda consigo baixar o SamuLauncher?</strong></summary>
-<p>Não no momento. Os instaladores e as releases antigas foram removidos temporariamente enquanto preparamos a nova versão. O download volta no site e no GitHub assim que o lançamento estiver pronto.</p>
+<summary><strong>O download está disponível no site?</strong></summary>
+<p>Ainda não. Nesta fase beta, o site continua sem download; a pré-release é publicada somente no GitHub. O download no site volta quando o beta estabilizar.</p>
 </details>
 
 <details>
-<summary><strong>Quando a nova versão será lançada?</strong></summary>
-<p>Ainda não há uma data definida. Acompanhe o <a href="https://github.com/ZickLabs/samulauncher">repositório</a> e as <a href="https://github.com/ZickLabs/samulauncher/issues">issues</a> para saber quando o download voltar.</p>
+<summary><strong>Vou perder minhas instâncias do SamuLauncher?</strong></summary>
+<p>Não. O Zick Launcher reaproveita a pasta <code>%APPDATA%\.samulauncher</code> na primeira abertura. As novas configurações ficam em <code>%APPDATA%\.zicklauncher</code>.</p>
 </details>
 
 <details>
-<summary><strong>Quem já tem o launcher instalado pode continuar jogando?</strong></summary>
-<p>Sim. A versão instalada continua funcionando normalmente. A verificação automática de atualizações fica pausada até a nova versão ser publicada.</p>
+<summary><strong>Quais mod loaders são suportados?</strong></summary>
+<p>Fabric, Forge, NeoForge e Quilt, escolhidos na criação da instância.</p>
 </details>
 
 <details>
-<summary><strong>O SamuLauncher é gratuito?</strong></summary>
-<p>Sim. Não há assinatura nem versão paga.</p>
+<summary><strong>Como funcionam as skins no multiplayer?</strong></summary>
+<p>Em servidores offline com o plugin SkinsRestorer, o launcher publica sua textura e gera um comando <code>/skin url</code> pronto para colar no chat.</p>
 </details>
 
 <details>
-<summary><strong>Preciso instalar o Java?</strong></summary>
-<p>Não. O launcher verifica o Java do sistema e baixa a versão necessária quando ela não existe.</p>
+<summary><strong>O Zick Launcher é gratuito?</strong></summary>
+<p>Sim. Não há assinatura nem versão paga. O projeto é independente e distribuído sob a licença MIT.</p>
 </details>
 
-<details>
-<summary><strong>Funciona no Mac ou no Linux?</strong></summary>
-<p>Não. Esta versão é exclusiva para Windows 10 e 11 de 64 bits.</p>
-</details>
+## 🛠️ Site local
 
-<details>
-<summary><strong>Onde ficam meus mods, saves e configurações?</strong></summary>
-<p>Cada instância tem a própria pasta. Use o botão <strong>Pasta de mods</strong> na aba Mods ou abra <strong>Configurações → Pastas</strong>. Os dados gerais ficam em <code>%APPDATA%\.samulauncher</code>.</p>
-</details>
-
-<details>
-<summary><strong>Como desinstalo?</strong></summary>
-<p>Abra <strong>Configurações → Aplicativos → Aplicativos instalados</strong>, encontre <strong>SamuLauncher</strong> e escolha <strong>Desinstalar</strong>.</p>
-</details>
-
-## 🧑‍💻 Código-fonte
-
-O código do launcher é aberto e fica no repositório [**ZickLabs/samulauncher**](https://github.com/ZickLabs/samulauncher). Licença **MIT**.
+O site é estático (HTML, CSS e JavaScript), sem etapa de build. Para visualizar:
 
 ```powershell
-git clone https://github.com/ZickLabs/samulauncher.git
-cd samulauncher
-npm install
-npm start
+python -m http.server 8080
+# ou abra index.html diretamente no navegador
 ```
 
-Para gerar o instalador: `npm run dist`. O instalador sai em `dist/`.
+## ⚠️ Aviso
 
-## 💬 Suporte
+Zick Launcher é um projeto independente e não é afiliado à Mojang Studios nem à Microsoft. Minecraft é uma marca da Mojang Studios.
 
-Encontrou um problema ou tem uma sugestão? [Abra uma issue](https://github.com/ZickLabs/samulauncher/issues).
+## 📄 Licença
 
----
-
-<p align="center">
-  Feito por <strong>Samu</strong> · <a href="https://zicklabs.github.io/samulauncher-site/">zicklabs.github.io/samulauncher-site</a>
-</p>
-
-<p align="center">
-  <sub>Não afiliado à Mojang Studios ou à Microsoft. Minecraft é uma marca da Mojang Studios.</sub>
-</p>
+Distribuído sob a licença **MIT**. Veja [LICENSE](LICENSE).

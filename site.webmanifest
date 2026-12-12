@@ -1,13 +1,13 @@
 {
-  "name": "SamuLauncher",
-  "short_name": "SamuLauncher",
-  "description": "Launcher de Minecraft com Fabric, Forge, NeoForge e Quilt.",
+  "name": "Zick Launcher",
+  "short_name": "Zick",
+  "description": "Launcher de Minecraft com instâncias, mods, skins em 3D e Fabric, Forge, NeoForge e Quilt.",
   "lang": "pt-BR",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#050607",
-  "theme_color": "#050607",
+  "background_color": "#060509",
+  "theme_color": "#060509",
   "icons": [
     {
       "src": "assets/img/icon-192.png",

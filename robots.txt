@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://zicklabs.github.io/samulauncher-site/sitemap.xml
+Sitemap: https://zicklabs.github.io/zick-launcher-site/sitemap.xml
