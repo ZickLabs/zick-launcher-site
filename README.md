@@ -18,12 +18,12 @@
 
 ---
 
-## 🚧 Beta em desenvolvimento
+## ✅ Versão 2.0.0 disponível
 
-O **Zick Launcher** é a nova geração do SamuLauncher. A primeira pré-release (**2.0.0-beta.1**) está publicada no repositório do launcher no GitHub.
+O **Zick Launcher** é a nova geração do SamuLauncher. A versão estável **2.0.0** está publicada e pode ser baixada direto do site oficial ou das Releases no GitHub.
 
-- O **site oficial continua sem download** nesta fase beta. O instalador é publicado apenas nas Releases do GitHub.
-- O download no site volta quando a versão estável for lançada.
+- **Baixar:** [site oficial](https://zicklabs.github.io/zick-launcher-site/#download) · [instalador no GitHub](https://github.com/ZickLabs/zick-launcher/releases/tag/v2.0.0)
+- O instalador é leve: o Minecraft, as bibliotecas e o Java são baixados no primeiro uso.
 - Quem já usava o SamuLauncher tem as instâncias, contas, skins e versões migradas automaticamente.
 
 ## ✨ O que é o Zick Launcher
@@ -55,7 +55,7 @@ Um launcher de Minecraft feito para deixar tudo em um só lugar: versões do jog
 
 <details>
 <summary><strong>O download está disponível no site?</strong></summary>
-<p>Ainda não. Nesta fase beta, o site continua sem download; a pré-release é publicada somente no GitHub. O download no site volta quando o beta estabilizar.</p>
+<p>Sim. A versão estável 2.0.0 está disponível na seção Download do site e na página de releases do GitHub, para Windows 10 e 11 de 64 bits.</p>
 </details>
 
 <details>
